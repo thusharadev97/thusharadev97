@@ -31,8 +31,9 @@ Starting prices for fixed-scope work: **$99** diagnostic · **$149** SEO/GEO sna
 
 ## Open-source & public work
 
-- [rls-42501-test](https://github.com/thusharadev97/rls-42501-test)(— fresh-project reproduction of the Supabase PostgreSQL 42501 grant/RLS failure (anon + two-tenant JWT tests, safe narrow-grants migration)
-- [rls-callcheck](https://github.com/thusharadev97/rls-callcheck)(— finds supabase-js calls that Postgres RLS policies and grants will reject (42501) or silently turn into no-ops)
+- Architectural feedback credited in [capi-dedup-gateway](https://github.com/paulistar/capi-dedup-gateway) (MIT, TypeScript/Hono) — two-state `PROCESSING → SENT` lease deduplication, PostgreSQL `UNIQUE (pixel_id, event_name, event_id)` + transactional outbox backing, and fail-loud single-replica guards for in-memory stores.
+- [rls-42501-test](https://github.com/thusharadev97/rls-42501-test) — fresh-project reproduction of the Supabase PostgreSQL 42501 grant/RLS failure (anon + two-tenant JWT tests, safe narrow-grants migration).
+- [rls-callcheck](https://github.com/thusharadev97/rls-callcheck) — finds supabase-js calls that Postgres RLS policies and grants will reject (42501) or silently turn into no-ops.
 
 ## Working principles
 
