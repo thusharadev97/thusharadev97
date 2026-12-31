@@ -11,6 +11,12 @@
   <a href="mailto:info@coreleadmedia.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/thusharadev97"><img src="https://img.shields.io/github/followers/thusharadev97?label=Follow&style=social" alt="GitHub Follow" /></a>
+  <a href="https://x.com/Thusharaekanay6"><img src="https://img.shields.io/twitter/follow/Thusharaekanay6?style=social" alt="X Follow" /></a>
+  <img src="https://komarev.com/ghpvc/?username=thusharadev97&label=Profile%20Views&color=0B1120&style=flat" alt="Profile Views" />
+</p>
+
 ---
 
 ## About me
