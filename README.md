@@ -4,6 +4,8 @@
 
 # Thushara Sanjeewa Ekanayake
 
+<img src="./assets/typing.svg" width="100%" alt="Supabase RLS rescue, Stripe webhook idempotency, AI agent guardrails">
+
 **Founder @ TrafficWork & CoreLead Media · Senior Full-Stack Systems Architect**
 
 <a href="https://github.com/thusharadev97"><img src="https://img.shields.io/github/followers/thusharadev97?label=Follow&style=social" alt="GitHub followers"></a>
@@ -125,3 +127,5 @@ const thushara = {
 Supabase RLS · PostgreSQL 42501 · row-level security · multi-tenant isolation · Next.js 15 security audit · TypeScript / Prisma · Stripe webhook idempotency · payment reconciliation · AI agent guardrails · LLM tool permissions · SaaS handover audit · GitHub / Supabase / Vercel / Stripe ownership transfer · Day-1 architecture review · technical SEO · GEO · Everflow · US lead generation · TrafficWork · CoreLead Media
 
 </details>
+
+<img src="./assets/wave.svg" width="100%" alt="">
