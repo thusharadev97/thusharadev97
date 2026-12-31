@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Thushara Sanjeewa Ekanayake. Your AI built the app. I lock the boundaries.">
+<img src="./assets/banner.gif" width="100%" alt="Thushara Sanjeewa Ekanayake. Your AI built the app. I lock the boundaries.">
 
 # Thushara Sanjeewa Ekanayake
 
